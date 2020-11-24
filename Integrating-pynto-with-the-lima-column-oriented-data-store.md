@@ -1,0 +1,1 @@
+pynto's column-based programming logic works fine with data from row-oriented data sources like csvs or SQL database, but it's not as fast as it could be.
