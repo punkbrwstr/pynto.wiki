@@ -1,3 +1,3 @@
 Welcome to the pynto wiki!
 
-[Getting started](/punkbrwstr/pynto/wiki/Getting-started)
+[Column-wise parallelism with pynto](https://github.com/punkbrwstr/pynto/wiki/Column-wise-parallelism-with-Pynto)
