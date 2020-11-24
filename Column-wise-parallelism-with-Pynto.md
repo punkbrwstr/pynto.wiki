@@ -1,0 +1,1 @@
+Time-series data analysis tends to be column-oriented: rolling or expanding window statistics.
